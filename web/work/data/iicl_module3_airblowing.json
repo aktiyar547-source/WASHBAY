@@ -1,0 +1,100 @@
+{
+ "quiz": [
+  {
+   "n": 1,
+   "q": "What type of equipment does MECRC use for air blowing?",
+   "o": [
+    "Diesel air compressor",
+    "Battery-powered portable leaf blower",
+    "Manual hand pump",
+    "Industrial vacuum"
+   ],
+   "a": 1
+  },
+  {
+   "n": 2,
+   "q": "Name a purpose of air blowing before washing.",
+   "o": [
+    "Increases water usage",
+    "Removes loose dirt and dust before washing",
+    "Replaces the need for washing entirely",
+    "Cools the container"
+   ],
+   "a": 1
+  },
+  {
+   "n": 3,
+   "q": "Where does the operator stand during air blowing?",
+   "o": [
+    "Outside the container",
+    "In the middle, facing the entrance",
+    "At the very back, facing the wall",
+    "On the roof"
+   ],
+   "a": 1
+  },
+  {
+   "n": 4,
+   "q": "Which direction does the operator blow, and how do they move?",
+   "o": [
+    "Doors to front panel, walking forward",
+    "Front panel toward doors, walking backward",
+    "Side to side, standing still",
+    "Upward, standing still"
+   ],
+   "a": 1
+  },
+  {
+   "n": 5,
+   "q": "What motion is used while blowing?",
+   "o": [
+    "Straight-line only",
+    "Half-circle waving motion",
+    "Full circular spinning motion",
+    "No specific motion required"
+   ],
+   "a": 1
+  },
+  {
+   "n": 6,
+   "q": "Name a PPE item specific to air blowing.",
+   "o": [
+    "Steel-toe sandals",
+    "Face mask",
+    "Swim goggles",
+    "Winter gloves only"
+   ],
+   "a": 1
+  },
+  {
+   "n": 7,
+   "q": "What should be checked before starting the blower?",
+   "o": [
+    "Fuel level",
+    "Battery charge and operational status",
+    "Tire pressure",
+    "Nothing needs checking"
+   ],
+   "a": 1
+  },
+  {
+   "n": 8,
+   "q": "What should you do if dust remains after blowing?",
+   "o": [
+    "Ignore it, water wash will handle it",
+    "Adjust speed and nozzle direction for better coverage",
+    "Use a vacuum instead",
+    "Report equipment failure immediately"
+   ],
+   "a": 1
+  }
+ ],
+ "tasks": [
+  "Skill Demonstrated \u2014 Observed",
+  "Wears full PPE before starting",
+  "Checks battery charge before beginning work",
+  "Positions correctly in the middle of the container",
+  "Uses the correct half-circle waving motion, moving backward",
+  "Fully clears dust from floor and corners"
+ ]
+}
